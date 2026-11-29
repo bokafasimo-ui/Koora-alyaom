@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:57:47.696Z",
+  "updatedAt": "2026-11-29T18:34:23.827Z",
   "matches": [
     {
       "home": "Botafogo FR",
@@ -7,10 +7,10 @@
       "league": "Campeonato Brasileiro Série A",
       "date": "2026-11-29",
       "time": "00:00 GMT",
-      "isLive": false,
-      "isFinished": true,
-      "homeScore": 1,
-      "awayScore": 2,
+      "isLive": true,
+      "isFinished": false,
+      "homeScore": 0,
+      "awayScore": 1,
       "homePenalties": null,
       "awayPenalties": null
     },
