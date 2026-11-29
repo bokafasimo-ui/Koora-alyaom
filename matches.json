@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:57:41.575Z",
+  "updatedAt": "2026-11-29T09:57:47.696Z",
   "matches": [
     {
       "home": "Botafogo FR",
@@ -7,8 +7,8 @@
       "league": "Campeonato Brasileiro Série A",
       "date": "2026-11-29",
       "time": "00:00 GMT",
-      "isLive": true,
-      "isFinished": false,
+      "isLive": false,
+      "isFinished": true,
       "homeScore": 1,
       "awayScore": 2,
       "homePenalties": null,
@@ -41,9 +41,9 @@
       "awayPenalties": null
     },
     {
-      "home": "Everton FC",
-      "away": "Liverpool FC",
-      "league": "Premier League",
+      "home": "Swansea City AFC",
+      "away": "Cardiff City FC",
+      "league": "Championship",
       "date": "2026-11-29",
       "time": "12:00 GMT",
       "isLive": false,
@@ -54,9 +54,9 @@
       "awayPenalties": null
     },
     {
-      "home": "Swansea City AFC",
-      "away": "Cardiff City FC",
-      "league": "Championship",
+      "home": "Everton FC",
+      "away": "Liverpool FC",
+      "league": "Premier League",
       "date": "2026-11-29",
       "time": "12:00 GMT",
       "isLive": false,
@@ -80,19 +80,6 @@
       "awayPenalties": null
     },
     {
-      "home": "Fortuna Sittard",
-      "away": "SC Heerenveen",
-      "league": "Eredivisie",
-      "date": "2026-11-29",
-      "time": "13:30 GMT",
-      "isLive": false,
-      "isFinished": false,
-      "homeScore": null,
-      "awayScore": null,
-      "homePenalties": null,
-      "awayPenalties": null
-    },
-    {
       "home": "Feyenoord Rotterdam",
       "away": "AFC Ajax",
       "league": "Eredivisie",
@@ -106,11 +93,11 @@
       "awayPenalties": null
     },
     {
-      "home": "US Sassuolo Calcio",
-      "away": "SSC Napoli",
-      "league": "Serie A",
+      "home": "Fortuna Sittard",
+      "away": "SC Heerenveen",
+      "league": "Eredivisie",
       "date": "2026-11-29",
-      "time": "14:00 GMT",
+      "time": "13:30 GMT",
       "isLive": false,
       "isFinished": false,
       "homeScore": null,
@@ -132,11 +119,11 @@
       "awayPenalties": null
     },
     {
-      "home": "Crystal Palace FC",
-      "away": "Hull City AFC",
-      "league": "Premier League",
+      "home": "US Sassuolo Calcio",
+      "away": "SSC Napoli",
+      "league": "Serie A",
       "date": "2026-11-29",
-      "time": "14:05 GMT",
+      "time": "14:00 GMT",
       "isLive": false,
       "isFinished": false,
       "homeScore": null,
@@ -145,8 +132,8 @@
       "awayPenalties": null
     },
     {
-      "home": "Brighton & Hove Albion FC",
-      "away": "Newcastle United FC",
+      "home": "Sunderland AFC",
+      "away": "Tottenham Hotspur FC",
       "league": "Premier League",
       "date": "2026-11-29",
       "time": "14:05 GMT",
@@ -171,8 +158,21 @@
       "awayPenalties": null
     },
     {
-      "home": "Sunderland AFC",
-      "away": "Tottenham Hotspur FC",
+      "home": "Crystal Palace FC",
+      "away": "Hull City AFC",
+      "league": "Premier League",
+      "date": "2026-11-29",
+      "time": "14:05 GMT",
+      "isLive": false,
+      "isFinished": false,
+      "homeScore": null,
+      "awayScore": null,
+      "homePenalties": null,
+      "awayPenalties": null
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Newcastle United FC",
       "league": "Premier League",
       "date": "2026-11-29",
       "time": "14:05 GMT",
@@ -236,9 +236,9 @@
       "awayPenalties": null
     },
     {
-      "home": "Arsenal FC",
-      "away": "Manchester City FC",
-      "league": "Premier League",
+      "home": "TSG 1899 Hoffenheim",
+      "away": "FC Augsburg",
+      "league": "Bundesliga",
       "date": "2026-11-29",
       "time": "16:30 GMT",
       "isLive": false,
@@ -249,9 +249,9 @@
       "awayPenalties": null
     },
     {
-      "home": "TSG 1899 Hoffenheim",
-      "away": "FC Augsburg",
-      "league": "Bundesliga",
+      "home": "Arsenal FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
       "date": "2026-11-29",
       "time": "16:30 GMT",
       "isLive": false,
@@ -314,19 +314,6 @@
       "awayPenalties": null
     },
     {
-      "home": "Coritiba FBC",
-      "away": "CR Flamengo",
-      "league": "Campeonato Brasileiro Série A",
-      "date": "2026-11-29",
-      "time": "19:00 GMT",
-      "isLive": false,
-      "isFinished": false,
-      "homeScore": null,
-      "awayScore": null,
-      "homePenalties": null,
-      "awayPenalties": null
-    },
-    {
       "home": "NEC",
       "away": "FC Twente '65",
       "league": "Eredivisie",
@@ -342,6 +329,19 @@
     {
       "home": "EC Vitória",
       "away": "Santos FC",
+      "league": "Campeonato Brasileiro Série A",
+      "date": "2026-11-29",
+      "time": "19:00 GMT",
+      "isLive": false,
+      "isFinished": false,
+      "homeScore": null,
+      "awayScore": null,
+      "homePenalties": null,
+      "awayPenalties": null
+    },
+    {
+      "home": "Coritiba FBC",
+      "away": "CR Flamengo",
       "league": "Campeonato Brasileiro Série A",
       "date": "2026-11-29",
       "time": "19:00 GMT",
@@ -405,8 +405,8 @@
       "awayPenalties": null
     },
     {
-      "home": "Mirassol FC",
-      "away": "CA Paranaense",
+      "home": "SC Corinthians Paulista",
+      "away": "Grêmio FBPA",
       "league": "Campeonato Brasileiro Série A",
       "date": "2026-11-29",
       "time": "21:30 GMT",
@@ -431,8 +431,8 @@
       "awayPenalties": null
     },
     {
-      "home": "SC Corinthians Paulista",
-      "away": "Grêmio FBPA",
+      "home": "Mirassol FC",
+      "away": "CA Paranaense",
       "league": "Campeonato Brasileiro Série A",
       "date": "2026-11-29",
       "time": "21:30 GMT",
